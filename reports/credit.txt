@@ -1,0 +1,8 @@
+T1,1000,Credit
+T3,3000,Credit
+T4,4500,Credit
+T6,7000,Credit
+T7,6999,Credit
+T11,1500,Credit
+T13,8756,Credit
+T15,2999,Credit
